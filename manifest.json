@@ -1,0 +1,16 @@
+{
+  "id": "community.greekkids.catalog",
+  "version": "1.0.0",
+  "name": "Παιδικές ταινίες στα Ελληνικά",
+  "description": "Κατάλογος παιδικών ταινιών (ηλικία 8+) που έχουν κυκλοφορήσει με ελληνική μεταγλώττιση. Μόνο λίστα - δεν παρέχει streams.",
+  "resources": ["catalog"],
+  "types": ["movie"],
+  "idPrefixes": ["tt"],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "greek-kids",
+      "name": "Παιδικές στα Ελληνικά"
+    }
+  ]
+}
